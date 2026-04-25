@@ -1,0 +1,33 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.Python
+
+# 虚拟环境
+venv/
+env/
+ENV/
+
+# 生成的图片（大文件不提交到git）
+generated_images_temp/*.png
+generated_images_temp/*.jpg
+generated_images_temp/*.jpeg
+
+# 工作流文件（可能包含个人信息）
+workflow_api.json
+*.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
